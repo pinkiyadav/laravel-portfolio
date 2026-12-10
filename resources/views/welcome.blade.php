@@ -418,6 +418,26 @@
                                         </div>
                                     </div>
                                 </div> -->
+                                <div class="portfolio-item py-5 border-bottom wow fadeInUp" data-wow-delay="0.3s">
+                                <div class="row g-4 align-items-center">
+                                    <div class="col-xl-12">
+                                        <h4 class="text-body">JobConnect – Online Job Portal</h4>
+                                        <!-- <h2 class="display-6 mb-0">Chat Application with api integration</h1> -->
+                                        <p><a href="https://job-connect.great-site.net/" target="_blank">https://job-connect.great-site.net/</a></p>
+                                        <p><i class="fa fa-check me-2"></i> Developed and deployed a full-featured job portal that connects employers with job seekers, featuring role-based access and job application management.</p>
+                                        <p><i class="fa fa-check me-2"></i> Developed a multi-role authentication system for Admin, Employer and Candidate users.</p>
+					<p><i class="fa fa-check me-2"></i> Implemented authentication and protected dashboard routes with CRUD operations for books, authors, categories and members.</p>
+					<p><i class="fa fa-check me-2"></i> Implemented job posting, editing, management and job categorization modules.</p>
+                                    	<p><i class="fa fa-check me-2"></i> Developed job search and filtering functionality based on keywords, location, categories and job types.</p>
+                                        <p><i class="fa fa-check me-2"></i> Implemented candidate profiles, education and work experience management.</p>
+                                        <p><i class="fa fa-check me-2"></i> Developed job application tracking and employer-side application management.</p>
+                                        <p><i class="fa fa-check me-2"></i> Implemented Saved Jobs functionality for candidates.</p>
+                                        <p><i class="fa fa-check me-2"></i> Implemented an in-dashboard notification system for user activities.</p>
+					<p><i> Tech: PHP 8.5, Laravel 13, MySQL, HTML5, CSS3, JavaScript, Bootstrap 5.</i></p>
+					</div>
+                                    
+                                </div>
+                            </div>
 			<div class="portfolio-item py-5 border-bottom wow fadeInUp" data-wow-delay="0.3s">
                                 <div class="row g-4 align-items-center">
                                     <div class="col-xl-12">
